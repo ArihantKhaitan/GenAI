@@ -1,0 +1,12 @@
+ollama
+requests
+flask
+requests
+python-dotenv
+fastapi
+uvicorn[standard]
+requests
+python-multipart
+pydantic
+aiofiles
+PyPDF2

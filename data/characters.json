@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "name": "Ranni the Witch",
+    "faction": "Carian Royalty",
+    "role": "Quest Giver",
+    "abilities": [
+      "Spirit Summoning",
+      "Dark Moon Magic"
+    ],
+    "lore": "Mysterious witch tied to the fate of the world, linked to moon rituals and prophecy."
+  },
+  {
+    "id": 2,
+    "name": "General Radahn",
+    "faction": "Demigod",
+    "role": "Boss",
+    "abilities": [
+      "Gravity Magic",
+      "Colossal Strength"
+    ],
+    "lore": "Legendary general who uses gravity powers and commands powerful mounted armies."
+  },
+  {
+    "id": 3,
+    "name": "Melina",
+    "faction": "Finger Maiden",
+    "role": "Guide",
+    "abilities": [
+      "Level Up",
+      "Summon Flame"
+    ],
+    "lore": "A quiet guide who helps the Tarnished traverse the Lands Between and ascend."
+  }
+]
